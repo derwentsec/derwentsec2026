@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybersecurity Blog &amp; Guides | DerwentSec, County Durham</title>
+    <meta name="description"
+        content="Plain-English cybersecurity guides from DerwentSec in Consett, County Durham — password managers, multi-factor authentication, OSINT and protecting your digital footprint.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <link rel="canonical" href="https://derwentsec.com/blog">
+    <meta name="theme-color" content="#111827">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="DerwentSec">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:url" content="https://derwentsec.com/blog">
+    <meta property="og:title" content="Cybersecurity Blog &amp; Guides | DerwentSec">
+    <meta property="og:description"
+        content="Plain-English cybersecurity guides — password managers, MFA, OSINT and protecting your digital footprint.">
+    <meta property="og:image" content="https://derwentsec.com/logoMain2025.png">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@derwent_sec">
+    <meta name="twitter:title" content="Cybersecurity Blog &amp; Guides | DerwentSec">
+    <meta name="twitter:description"
+        content="Plain-English cybersecurity guides — password managers, MFA, OSINT and protecting your digital footprint.">
+    <meta name="twitter:image" content="https://derwentsec.com/logoMain2025.png">
+
+    <link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.png" type="image/png">
+
+    <!-- Structured data: blog listing -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "@id": "https://derwentsec.com/blog#blog",
+      "name": "Cybersecurity Insights",
+      "url": "https://derwentsec.com/blog",
+      "description": "Plain-English cybersecurity guides for home users and small businesses.",
+      "inLanguage": "en-GB",
+      "publisher": { "@id": "https://derwentsec.com/#business" }
+    }
+    </script>
+</head>
+
+<body class="antialiased">
+
+    <header class="bg-gray-900/95 sticky top-0 z-50 border-b border-gray-700">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center" aria-label="Main">
+            <a href="/" class="flex items-center gap-3">
+                <img src="logo-320.webp" alt="" width="36" height="36" class="w-9 h-9 rounded-lg">
+                <span class="text-2xl font-bold text-white">DerwentSec</span>
+            </a>
+            <div class="hidden lg:flex items-center space-x-8">
+                <a href="/#services" class="text-gray-300 hover:text-blue-400 transition-colors">Services</a>
+                <a href="/#exposure-report" class="text-gray-300 hover:text-blue-400 transition-colors">Exposure Report</a>
+                <a href="/#ot-security" class="text-gray-300 hover:text-blue-400 transition-colors">OT Security</a>
+                <a href="/blog" class="text-gray-300 hover:text-blue-400 transition-colors">Blog</a>
+                <a href="/#contact" class="text-gray-300 hover:text-blue-400 transition-colors">Contact</a>
+
+                <div class="flex items-center space-x-4 pl-4 border-l border-gray-700">
+                    <a href="https://x.com/derwent_sec" target="_blank" rel="noopener" aria-label="Follow us on X (formerly Twitter)"
+                        class="text-gray-300 hover:text-blue-400 transition-colors">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M18.901 1.153h3.682l-8.026 9.273 9.492 11.455h-7.794l-5.694-6.883-7.55 6.883H.272l8.363-9.664L0 1.153h8.175l5.127 6.208L18.901 1.153zm-.21 19.34L7.545 3.003H5.25L17.79 21.49H18.69z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61580143148961" target="_blank" rel="noopener" aria-label="Follow us on Facebook"
+                        class="text-gray-300 hover:text-blue-400 transition-colors">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.96 3.65 9.07 8.44 9.8V15h-2.54v-3h2.54V9.75c0-2.5 1.52-3.87 3.78-3.87 1.08 0 2.01.17 2.28.32v2.54h-1.5c-1.24 0-1.48.59-1.48 1.46V12h3.04l-.49 3h-2.55v5.8c4.79-.73 8.44-4.84 8.44-9.8z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <button id="mobile-menu-button" type="button" class="lg:hidden p-2 -mr-2 text-white"
+                aria-label="Menu" aria-controls="mobile-menu" aria-expanded="false">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+                    aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden lg:hidden px-6 pb-4 border-t border-gray-800">
+            <a href="/#services" class="block py-3 text-gray-200 hover:text-blue-400 transition-colors">Services</a>
+            <a href="/#exposure-report" class="block py-3 text-gray-200 hover:text-blue-400 transition-colors">Exposure Report</a>
+            <a href="/#ot-security" class="block py-3 text-gray-200 hover:text-blue-400 transition-colors">OT Security</a>
+            <a href="/blog" class="block py-3 text-gray-200 hover:text-blue-400 transition-colors">Blog</a>
+            <a href="/#contact" class="block py-3 text-gray-200 hover:text-blue-400 transition-colors">Contact</a>
+            <div class="flex items-center space-x-6 pt-3">
+                <a href="https://x.com/derwent_sec" target="_blank" rel="noopener" aria-label="Follow us on X (formerly Twitter)"
+                    class="text-gray-300 hover:text-blue-400 transition-colors">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M18.901 1.153h3.682l-8.026 9.273 9.492 11.455h-7.794l-5.694-6.883-7.55 6.883H.272l8.363-9.664L0 1.153h8.175l5.127 6.208L18.901 1.153zm-.21 19.34L7.545 3.003H5.25L17.79 21.49H18.69z" />
+                    </svg>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61580143148961" target="_blank" rel="noopener" aria-label="Follow us on Facebook"
+                    class="text-gray-300 hover:text-blue-400 transition-colors">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.96 3.65 9.07 8.44 9.8V15h-2.54v-3h2.54V9.75c0-2.5 1.52-3.87 3.78-3.87 1.08 0 2.01.17 2.28.32v2.54h-1.5c-1.24 0-1.48.59-1.48 1.46V12h3.04l-.49 3h-2.55v5.8c4.79-.73 8.44-4.84 8.44-9.8z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-16 md:py-24">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-white text-center section-title mb-16">
+                Cybersecurity Insights
+            </h1>
+
+            <div class="space-y-12">
+
+                <article class="glass-card p-6 md:p-8 hover:border-blue-500 transition-all duration-300">
+                    <div class="flex flex-col md:flex-row md:items-start gap-6">
+                        <div class="flex-grow">
+                            <p class="text-sm uppercase tracking-wider text-blue-400 mb-2">Password Security | 2025</p>
+                            <h2 class="text-2xl font-bold text-white mb-3 hover:text-blue-300 transition-colors">                                
+                                <a href="https://www.notion.so/craigswork/Password-Security-and-Multifactor-Authentication-2a09a62fb0df80889c99f1de4a4e8688?source=copy_link" target="_blank" rel="noopener">The Simple Secret to Strong Passwords and MFA</a>
+                            </h2>                            
+                            <a href="https://www.notion.so/craigswork/Password-Security-and-Multifactor-Authentication-2a09a62fb0df80889c99f1de4a4e8688?source=copy_link" target="_blank" rel="noopener"
+                                class="text-blue-400 font-medium hover:text-blue-500 flex items-center">
+                                Read More
+                                <svg class="w-4 h-4 ml-2" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                    viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="glass-card p-6 md:p-8 hover:border-blue-500 transition-all duration-300">
+                    <div class="flex flex-col md:flex-row md:items-start gap-6">
+                        <div class="flex-grow">
+                            <p class="text-sm uppercase tracking-wider text-blue-400 mb-2">Open Source Intelligence (OSINT) | 2025</p>
+                            <h2 class="text-2xl font-bold text-white mb-3 hover:text-blue-300 transition-colors">                                
+                                <a href="https://www.notion.so/craigswork/Open-Source-Intelligence-2a19a62fb0df803aa39ae63c6332ab08?source=copy_link" target="_blank" rel="noopener">Investigate Yourself with Open Source Intelligence</a>
+                            </h2>                            
+                            <a href="https://www.notion.so/craigswork/Open-Source-Intelligence-2a19a62fb0df803aa39ae63c6332ab08?source=copy_link" target="_blank" rel="noopener"
+                                class="text-blue-400 font-medium hover:text-blue-500 flex items-center">
+                                Read More
+                                <svg class="w-4 h-4 ml-2" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                    viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                
+
+            </div>
+
+            <div class="mt-16 text-center">
+                <p class="text-gray-400">End of recent posts. Check back soon!</p>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 border-t border-gray-700">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-400 space-y-2">
+            <p class="text-white font-semibold">DerwentSec</p>
+            <p>Consett, County Durham, North East England</p>
+            <p>
+                <a href="tel:+447841699385" class="hover:text-blue-400 transition-colors">07841 699385</a>
+                <span class="mx-2 text-gray-600">|</span>
+                <a href="mailto:security@derwentsec.com"
+                    class="hover:text-blue-400 transition-colors">security@derwentsec.com</a>
+            </p>
+            <p class="text-sm text-gray-400">Serving Consett, Stanley, Durham, Gateshead, Newcastle upon Tyne and the
+                surrounding area &mdash; remote support available UK-wide.</p>
+            <p class="pt-2">&copy; 2026 DerwentSec. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="site.js" defer></script>
+
+</body>
+
+</html>

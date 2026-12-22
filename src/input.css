@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Inter';
+  src: url('inter.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@layer base {
+  body { background-color: #111827; color: #E5E7EB; }
+  section[id] { scroll-margin-top: 4.5rem; }
+  :focus-visible { outline: 3px solid #60A5FA; outline-offset: 3px; border-radius: 4px; }
+}
+
+@layer components {
+  .glass-card {
+    background: rgba(31, 41, 55, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 1rem;
+  }
+  .accent-glow { box-shadow: 0 0 15px rgba(59, 130, 246, 0.4), 0 0 5px rgba(59, 130, 246, 0.6); }
+  /* fit-content + auto margins keeps the underline tight AND the heading centred */
+  .section-title {
+    border-bottom: 2px solid #3B82F6;
+    padding-bottom: 0.5rem;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after { transition: none !important; }
+}
