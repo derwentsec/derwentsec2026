@@ -1,9 +1,0 @@
-# robots.txt for https://derwentsec.com/
-
-User-agent: *
-Allow: /
-
-# Private / non-business pages - not part of the site
-
-
-Sitemap: https://derwentsec.com/sitemap.xml
